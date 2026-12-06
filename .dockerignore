@@ -1,0 +1,14 @@
+**/node_modules
+node_modules
+**/venv
+venv
+**/.venv
+.venv
+**/__pycache__
+.git
+.savepoints
+frontend/dist
+*.zip
+*.tgz
+.env
+.env.*

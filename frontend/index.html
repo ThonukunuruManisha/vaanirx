@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.addEventListener('error', function(e) {
+        document.getElementById('root').innerHTML =
+          '<div style="background:#0f172a;color:#f87171;padding:2rem;font-family:monospace;font-size:13px;white-space:pre-wrap">' +
+          '<b style="font-size:16px">JS Crash:</b>\n' + (e.message || '') + '\n\n' + (e.filename || '') + ':' + e.lineno + '\n\n' + (e.error?.stack || '') +
+          '</div>';
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        document.getElementById('root').innerHTML =
+          '<div style="background:#0f172a;color:#fb923c;padding:2rem;font-family:monospace;font-size:13px;white-space:pre-wrap">' +
+          '<b style="font-size:16px">Unhandled Promise Rejection:</b>\n' + (e.reason?.stack || e.reason || '') +
+          '</div>';
+      });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

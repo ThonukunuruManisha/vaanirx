@@ -1,0 +1,15 @@
+{
+  "include": ["backend"],
+  "pythonPath": "/Users/mthonukunuru/Desktop/VaaniRx-Demo/backend/venv/bin/python3.14",
+  "venvPath": "/Users/mthonukunuru/Desktop/VaaniRx-Demo/backend",
+  "venv": "venv",
+  "pythonVersion": "3.14",
+  "pythonPlatform": "Darwin",
+  "typeCheckingMode": "off",
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportUnusedImport": "none",
+  "reportUndefinedVariable": "none",
+  "reportUnknownMemberType": "none",
+  "reportPrivateImportUsage": "none"
+}
